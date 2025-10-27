@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there👋
 
-<!--
-**Alkama4/Alkama4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate hobbyist who loves tinkering around with tech. I spend most of my free time building web apps, self-hosting services, and managing my own systems. I'm always digging deeper and learning more as I go, so who knows what I'll be up to next!
 
-Here are some ideas to get you started:
+#### Fluent Languages and frameworks
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,python,fastapi,mysql,redis" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Know the basics of
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=c,java,php,ardiuno,grafana" />
+</a>
+
+#### Systems & Platforms
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=docker,nginx,ubuntu,debian,raspberrypi,windows" />
+</a>
+
+#### Favourite tools
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=git,vscode,blender" />
+</a>
