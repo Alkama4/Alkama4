@@ -1,6 +1,6 @@
 ## Hi there, I'm Alkama👋
 
-I'm a passionate hobbyist who loves tinkering with tech. Most of my free time goes into building web apps, managing self-hosted systems, and finding new ways to bring my ideas to life. I’m always learning and exploring new things, so who knows what I’ll be up to next!
+I'm a passionate hobbyist who loves tinkering with tech. Most of my free time goes into building web apps, managing self-hosted systems, and finding new ways to bring my ideas to life. I'm always learning and exploring new things, so who knows what I'll be up to next!
 
 #### Fluent Languages and frameworks
 <a href="https://skillicons.dev" target="_blank">
