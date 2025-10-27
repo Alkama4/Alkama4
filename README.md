@@ -7,11 +7,6 @@ I'm a passionate hobbyist who loves tinkering around with tech. I spend most of 
   <img src="https://skillicons.dev/icons?i=html,css,js,vue,python,fastapi,mysql,redis" />
 </a>
 
-#### Know the basics of
-<a href="https://skillicons.dev" target="_blank">
-  <img src="https://skillicons.dev/icons?i=c,java,php,ardiuno,grafana" />
-</a>
-
 #### Systems & Platforms
 <a href="https://skillicons.dev" target="_blank">
   <img src="https://skillicons.dev/icons?i=docker,nginx,ubuntu,debian,raspberrypi,windows" />
@@ -21,3 +16,10 @@ I'm a passionate hobbyist who loves tinkering around with tech. I spend most of 
 <a href="https://skillicons.dev" target="_blank">
   <img src="https://skillicons.dev/icons?i=git,vscode,blender" />
 </a>
+
+<!-- 
+#### Have played around with
+<a href="https://skillicons.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=c,arduino,java,php,grafana" />
+</a>
+-->
